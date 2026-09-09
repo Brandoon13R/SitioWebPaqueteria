@@ -1,12 +1,16 @@
+/* Variables de colores */
 :root{
-    --color-principal: rgb(105, 194, 33);
-    --color-secundario: rgb(33, 79, 194);
+    --color-principal: rgb(28, 204, 204);
+    --color-secundario: rgb(52, 202, 202);
     --color-terciario: rgb(201, 28, 28);
     --color-fuente: rgb(255, 255, 255);
+    --color-botones: rgb(0, 0, 0);
 }
 
+/*Selectores globales*/
 html{
     font-size: 62.5%;
+    box-sizing: border-box;/*Box Sizing funciona haciendo que el padding y el border no afecten el tamaño del elemento*/
 }
 
 body{
@@ -14,15 +18,41 @@ body{
     font-family: 'Roboto', sans-serif;
 }
 
+.boton{
+    background-color: var(--color-secundario);
+    color: var(--color-botones);
+    font-size: 1.8rem;
+    margin-top: 1rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    border: none;
+    border-radius: 0.8rem;
+    text-align: center;
+    padding: 1rem 2rem;
+    text-decoration: none;
+}
+
+/*Selectores de elementos para reglas de tipografía /Design System*/
+h1{
+    font-size: 3.8rem;
+}
+h2{
+    font-size: 2.8rem;
+}
+h3{
+    font-size: 1.8rem;
+}
+h1, h2, h3{
+    text-align: center;
+}
+
+/*Selectores de clases*/
 .titulo{
     color: var(--color-principal);
-    text-align: center;
-    font-size: 2.6rem;
-    margin: 1rem 0;
 }
 
 .titulo span{
-    font-size: 3.4rem;
+    font-size: 1.8rem;
     font-family:'Times New Roman', Times, serif;
 }
 
@@ -48,4 +78,15 @@ body{
     font-size: 2rem;
     font-weight: bold;
     padding: 1rem;
+}
+
+.contenedor-box{
+    display: flex;
+    margin-top: 3rem;
+}
+
+.box{
+    flex: 100%;
+    padding: 2rem; /*Padding para */
+    text-align: center;
 }
