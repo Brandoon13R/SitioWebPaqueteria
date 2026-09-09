@@ -2,7 +2,7 @@
 :root{
     --color-principal: rgb(28, 204, 204);
     --color-secundario: rgb(52, 202, 202);
-    --color-terciario: rgb(201, 28, 28);
+    --color-terciario: rgb(34, 241, 203);
     --color-fuente: rgb(255, 255, 255);
     --color-botones: rgb(0, 0, 0);
 }
@@ -11,6 +11,11 @@
 html{
     font-size: 62.5%;
     box-sizing: border-box;/*Box Sizing funciona haciendo que el padding y el border no afecten el tamaño del elemento*/
+}
+
+/*Selector universal*/
+*, *:before, *:after{
+    box-sizing: inherit;/*box sizing heredado*/
 }
 
 body{
@@ -22,14 +27,24 @@ body{
     background-color: var(--color-secundario);
     color: var(--color-botones);
     font-size: 1.8rem;
-    margin-top: 1rem;
+    margin-top: 1.5rem;
     text-transform: uppercase;
     font-weight: bold;
     border: none;
-    border-radius: 0.8rem;
+    border-radius: 1rem;
     text-align: center;
     padding: 1rem 2rem;
     text-decoration: none;
+}
+
+@media (min-width: 480px) {/*Media Query para pantallas de 480px o más*/
+    .boton{/*Selector de clase para botones*/
+        width: auto;/*Establece el ancho del botón a automático para pantallas más grandes*/
+    }
+}
+ /*Efecto hover para el boton*/
+.boton:hover{
+    background-color: var(--color-terciario);
 }
 
 /*Selectores de elementos para reglas de tipografía /Design System*/
@@ -60,17 +75,19 @@ h1, h2, h3{
     background-color: var(--color-principal);
 }
 
-.contenedor{
-    max-width: 120rem;
-    margin: 0 auto;
-}
-
-.navegacion{
+.navegacion-principal{
     display: flex;
+    flex-direction: column;
     justify-content: space-around;
 }
 
-.navegacion a{
+@media (min-width: 768px) {
+    .navegacion-principal{
+        flex-direction: row;
+    }
+}
+
+.navegacion-principal a{
     display: block;
     text-align: center;
     color: var(--color-fuente);
@@ -80,13 +97,30 @@ h1, h2, h3{
     padding: 1rem;
 }
 
+.navegacion-principal a:hover{
+    background-color: var(--color-terciario);
+    color: var(--color-botones);
+}
+
+.contenedor{
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
 .contenedor-box{
     display: flex;
+    flex-direction: column;
     margin-top: 3rem;
 }
 
+@media (min-width: 768px) {
+    .contenedor-box{
+        flex-direction: row;
+    }
+}
+
 .box{
-    flex: 100%;
-    padding: 2rem; /*Padding para */
-    text-align: center;
+    flex: 50%; /*flex: 100% hace que el elemento ocupe todo el espacio disponible en su contenedor */
+    padding: 3rem; /*Padding para agregar espacio alrededor del contenido */
+    text-align: center; /*Alineamos el texto */
 }
