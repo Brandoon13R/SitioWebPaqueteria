@@ -23,11 +23,18 @@ body{
     font-family: 'Roboto', sans-serif;
 }
 
+.contenedor{
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
 .boton{
     background-color: var(--color-secundario);
     color: var(--color-botones);
+    width: 90%;
     font-size: 1.8rem;
     margin-top: 1.5rem;
+    margin-bottom: auto;
     text-transform: uppercase;
     font-weight: bold;
     border: none;
@@ -84,6 +91,7 @@ h1, h2, h3{
 @media (min-width: 768px) {
     .navegacion-principal{
         flex-direction: row;
+        justify-content: space-evenly;
     }
 }
 
@@ -102,25 +110,3 @@ h1, h2, h3{
     color: var(--color-botones);
 }
 
-.contenedor{
-    max-width: 120rem;
-    margin: 0 auto;
-}
-
-.contenedor-box{
-    display: flex;
-    flex-direction: column;
-    margin-top: 3rem;
-}
-
-@media (min-width: 768px) {
-    .contenedor-box{
-        flex-direction: row;
-    }
-}
-
-.box{
-    flex: 50%; /*flex: 100% hace que el elemento ocupe todo el espacio disponible en su contenedor */
-    padding: 3rem; /*Padding para agregar espacio alrededor del contenido */
-    text-align: center; /*Alineamos el texto */
-}
