@@ -1,9 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OmniPack Express</title>
+    <title>OmniPack Express | Paquetería y Mensajería</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+
     <link rel="preload" href="css/normalize.css" as="style">
     <link rel="stylesheet" href="css/normalize.css">
 
@@ -11,13 +15,16 @@
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-    <header>
-        <h1 class="titulo">OmniPack<span>Express</span></h1>
+    <header class="site-header">
+        <div class="contenedor header-contenido">
+            <h1 class="titulo">OmniPack <span>Express</span></h1>
+            <p class="eslogan-header">Tu envío, nuestra prioridad</p>
+        </div>
     </header>
 
     <div class="nav-bg">
         <nav class="navegacion-principal contenedor">
-            <a href="index.html">Inicio</a>
+            <a href="index.html" class="activo">Inicio</a>
             <a href="servicios.html">Servicios</a>
             <a href="rastreos.html">Rastreos</a>
             <a href="Nosotros.html">Nosotros</a>
@@ -25,77 +32,227 @@
         </nav>
     </div>
 
-    <section class="">
-        <div>
-            <h2>Servicio de paqueter&iacute;a y mensajer&iacute;a</h2>
-            <div>
-                <p>Nos aseguramos que tus paquetes siempre lleguen a tiempo</p>
+    <section class="hero">
+        <div class="hero-contenido contenedor">
+            <span class="hero-badge">Envíos seguros a todo el país</span>
+            <h2>Servicio de paquetería y mensajería</h2>
+            <p class="hero-texto">Nos aseguramos de que tus paquetes siempre lleguen a tiempo, con recolección a domicilio y monitoreo en cada kilómetro.</p>
+            <div class="hero-acciones">
+                <a href="contacto.html" class="boton">Solicita una cotización</a>
+                <a href="rastreos.html" class="boton boton-secundario">Rastrear envío</a>
             </div>
-            
-            <a href="#" class="boton">Solicita una cotizaci&oacute;n </a>
+            <div class="hero-metricas">
+                <div class="metrica">
+                    <strong>24h</strong>
+                    <span>Entregas express</span>
+                </div>
+                <div class="metrica">
+                    <strong>99.4%</strong>
+                    <span>Puntualidad</span>
+                </div>
+                <div class="metrica">
+                    <strong>24/7</strong>
+                    <span>Soporte y rastreo</span>
+                </div>
+            </div>
         </div>
     </section>
 
-    <main>
-        <section>
-            <h2>Logistica con Excelencia</h2>
-            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-        </section>
-        
-        <section>
-            <div>
-                <h2>Paqueteria y Mensajeria</h2>
-                <h3>Tus envios estan seguros con nosotros</h3>
-                <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>   
-                <a class="boton" href="servicios.html">Conoce más</a>
+    <main class="contenedor">
+        <!-- Sección 1: Logística con Excelencia -->
+        <section class="seccion">
+            <div class="seccion-encabezado">
+                <span class="subtitulo-etiqueta">¿Por qué elegirnos?</span>
+                <h2>Logística con Excelencia</h2>
+                <p class="seccion-descripcion">Optimizamos cada etapa del traslado para ofrecerte soluciones rápidas, seguras y adaptadas a las necesidades de tu hogar o empresa.</p>
+            </div>
+
+            <div class="grid-beneficios">
+                <article class="tarjeta-beneficio">
+                    <div class="icono-circulo" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                        </svg>
+                    </div>
+                    <h3>Entregas Puntuales</h3>
+                    <p>Rutas inteligentes que garantizan entregas el mismo día o al día siguiente en las principales ciudades.</p>
+                </article>
+
+                <article class="tarjeta-beneficio">
+                    <div class="icono-circulo" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Resguardo Garantizado</h3>
+                    <p>Embalaje reforzado, sellos de seguridad y cobertura contra imprevistos para tu total tranquilidad.</p>
+                </article>
+
+                <article class="tarjeta-beneficio">
+                    <div class="icono-circulo" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="1" y="3" width="15" height="13" rx="2"/>
+                            <path d="M16 8h4l3 3v5h-7V8z"/>
+                            <circle cx="5.5" cy="18.5" r="2.5"/>
+                            <circle cx="18.5" cy="18.5" r="2.5"/>
+                        </svg>
+                    </div>
+                    <h3>Recolección a Domicilio</h3>
+                    <p>Pasamos por tus paquetes a tu oficina, bodega o domicilio sin filas ni traslados innecesarios.</p>
+                </article>
             </div>
         </section>
 
-        <section>
-            <div>
-                <h2>Rastreo Inteligente Paquetes</h2>
-                <h3>Rastrea tus envios en tiempo real</h3>
-                <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                <a class="boton" href="rastreos.html">Rastrea tu paquete</a>
+        <!-- Secciones 2 y 3: Paquetería y Mensajería + Rastreo Inteligente -->
+        <section class="seccion">
+            <div class="grid-destacados">
+                <article class="tarjeta-destacada">
+                    <div class="tarjeta-icono" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h2>Paquetería y Mensajería</h2>
+                    <h3>Tus envíos están seguros con nosotros</h3>
+                    <p>Desde sobres urgentes hasta carga consolidada para tu negocio. Contamos con tarifas flexibles por peso y volumen, entregas programadas y atención personalizada.</p>
+                    <ul class="lista-caracteristicas">
+                        <li>Envíos locales, nacionales e internacionales</li>
+                        <li>Guías prepagadas para tiendas en línea</li>
+                        <li>Confirmación digital de entrega</li>
+                    </ul>
+                    <a class="boton" href="servicios.html">Conoce más</a>
+                </article>
+
+                <article class="tarjeta-destacada tarjeta-destacada--oscura">
+                    <div class="tarjeta-icono" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                    </div>
+                    <h2>Rastreo Inteligente de Paquetes</h2>
+                    <h3>Rastrea tus envíos en tiempo real</h3>
+                    <p>Consulta la ubicación exacta de tu paquete en cualquier momento con tu número de guía y recibe notificaciones automáticas en cada punto de control.</p>
+                    <ul class="lista-caracteristicas">
+                        <li>Actualizaciones minuto a minuto vía GPS</li>
+                        <li>Alertas por correo y mensajería instantánea</li>
+                        <li>Historial completo de movimientos</li>
+                    </ul>
+                    <a class="boton" href="rastreos.html">Rastrea tu paquete</a>
+                </article>
             </div>
         </section>
-        
-        <section>
-            <h2>Aliados Estratégicos</h2>
-            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+        <!-- Sección 4: Aliados Estratégicos -->
+        <section class="seccion seccion-fondo-suave">
+            <div class="seccion-encabezado">
+                <span class="subtitulo-etiqueta">Empresas que confían en nosotros</span>
+                <h2>Aliados Estratégicos</h2>
+                <p class="seccion-descripcion">Impulsamos la cadena de suministro de marcas líderes en comercio electrónico, retail, industria farmacéutica y pequeñas empresas.</p>
+            </div>
+
+            <div class="aliados-grid">
+                <div class="aliado-card">
+                    <strong>MercadoNorte</strong>
+                    <span>E-commerce</span>
+                </div>
+                <div class="aliado-card">
+                    <strong>FarmaVida</strong>
+                    <span>Cadena de frío</span>
+                </div>
+                <div class="aliado-card">
+                    <strong>TechStore MX</strong>
+                    <span>Tecnología</span>
+                </div>
+                <div class="aliado-card">
+                    <strong>ModaUrbana</strong>
+                    <span>Retail</span>
+                </div>
+                <div class="aliado-card">
+                    <strong>AgroExpress</strong>
+                    <span>Distribución</span>
+                </div>
+            </div>
         </section>
 
-        <section>
-            <h2>Cobertura Nacional</h2>
-            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <!-- Sección 5: Cobertura Nacional -->
+        <section class="seccion">
+            <div class="cobertura-contenedor">
+                <div class="cobertura-texto">
+                    <span class="subtitulo-etiqueta">Alcance sin fronteras</span>
+                    <h2>Cobertura Nacional</h2>
+                    <p>Conectamos cada rincón del país mediante una red sólida de centros de distribución, flotilla moderna y rutas aéreas y terrestres optimizadas para llegar a zonas urbanas y rurales.</p>
+                    <a href="servicios.html" class="boton">Ver zonas de cobertura</a>
+                </div>
+
+                <div class="cobertura-stats">
+                    <div class="stat-caja">
+                        <strong>32</strong>
+                        <span>Estados cubiertos</span>
+                    </div>
+                    <div class="stat-caja">
+                        <strong>+120</strong>
+                        <span>Centros de distribución</span>
+                    </div>
+                    <div class="stat-caja">
+                        <strong>+850</strong>
+                        <span>Unidades en ruta</span>
+                    </div>
+                    <div class="stat-caja">
+                        <strong>+15,000</strong>
+                        <span>Paquetes diarios</span>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section>
-            <h2>Conocenos</h2>
-            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <!-- Sección 6: Conócenos -->
+        <section class="seccion">
+            <div class="conocenos-card">
+                <div class="conocenos-contenido">
+                    <span class="subtitulo-etiqueta">Nuestra historia</span>
+                    <h2>Conócenos</h2>
+                    <p>En <strong>OmniPack Express</strong> combinamos más de 10 años de experiencia logística con tecnología de vanguardia. Nacimos con la misión de hacer que enviar un paquete sea tan sencillo, rápido y transparente como enviar un mensaje.</p>
+                    <p>Trabajamos día a día bajo principios de puntualidad, cuidado en cada entrega y compromiso con rutas sustentables.</p>
+                    <a href="Nosotros.html" class="boton">Sobre nuestra empresa</a>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <section>
-            <h3>Contacto</h3>
-            <p>(123) 456-7890</p>
-            <p>enviosPQ@example.com</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quibusdam placeat porro, corporis vitae ullam odit, ut dignissimos minima excepturi voluptatibus eos! Reiciendis suscipit placeat eveniet cumque. Ipsum tempora sunt enim?</p> 
-        </section>
+    <footer class="site-footer">
+        <div class="contenedor footer-grid">
+            <section class="footer-col">
+                <h3>OmniPack Express</h3>
+                <p>Soluciones integrales en paquetería, mensajería y logística nacional para personas y empresas que exigen puntualidad y confianza.</p>
+            </section>
 
-        <section>
-            <h3>Menu</h3>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="servicios.html">Servicios</a></li>
-                <li><a href="rastreos.html">Rastreos</a></li>
-                <li><a href="Nosotros.html">Nosotros</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-            </ul>
-        </section>
+            <section class="footer-col">
+                <h3>Contacto</h3>
+                <ul class="footer-lista">
+                    <li>Tel: (123) 456-7890</li>
+                    <li>Correo: enviosPQ@example.com</li>
+                    <li>Horario: Lun - Sáb, 8:00 a 20:00 hrs</li>
+                </ul>
+            </section>
 
-        <p>&copy; 2026 OmniPackExpress. Todos los derechos reservados.</p>
+            <section class="footer-col">
+                <h3>Menú</h3>
+                <ul class="footer-lista">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="rastreos.html">Rastreos</a></li>
+                    <li><a href="Nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="footer-copyright">
+            <p>&copy; 2026 OmniPackExpress. Todos los derechos reservados.</p>
+        </div>
     </footer>
 </body>
 </html>
